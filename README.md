@@ -84,9 +84,13 @@ Here are some ideas to get you started:
 
 **Description:** SOS Cameroon is designed to provide immediate help during emergencies with features like a Panic Button, Voice Alerts, and Location Sharing. The app allows users to quickly alert their chosen contacts, sharing their real-time location with just a tap, voice command, or gesture. Whether you're in an unsafe situation or need assistance, SOS Cameroon empowers you to take action and get help fast. Download the app for peace of mind and safety at your fingertips.
 
-**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Google Maps
+**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Location-Aware Architecture
 
 **State Management:** BLoC (cubit)
+
+**Integrations:** Google Maps, Location Services, Firebase
+
+**Key Features:** Panic Button, Voice Alerts, Gesture Activation, Real-Time Location Sharing, Emergency Contact Notifications
 
 
 <div style="display: flex; justify-content: center;">
@@ -102,9 +106,125 @@ Here are some ideas to get you started:
   </p> -->
 </div>
 
-### CamVoyage by Caasitech
+
+### SOS Nigeria (Android & IOS)
+
+**Description:** A Nigeria-focused emergency response platform designed to provide users with rapid access to emergency assistance. The system is centered around emergency alerts, location-based assistance, and communication during critical situations.
+
+**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Mobile Client-Server Architecture, Location-Aware Architecture
+
+**State Management:** BLoC (cubit)
+
+**Integrations:** Location Services, Firebase, Google Maps
+
+**Key Features:** Emergency Alerts, Location Sharing, Emergency Contacts, Rapid SOS Activation
+
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://play.google.com/store/apps/details?id=com.sosbycaasitech.nigeria&pcampaignid=web_share">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
+    </a>
+  </p>
+  <p align="center">
+    <a href="https://apps.apple.com/se/app/sos-nigeria/id6746138237?l=en-GB&platform=ipad">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
+    </a>
+  </p>
+</div>
+
+### Alertz (Android & IOS)
+
+**Description:** Alertz is an emergency alert and notification application developed as part of the broader emergency-response technology work. The application focuses on delivering timely alerts and helping users communicate important events and safety information.
+
+**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Google Maps, Mobile Client-Server Architecture
+
+**State Management:** BLoC (cubit)
+
+**Integrations:** Location Services, Firebase, Google Maps
+
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://play.google.com/store/apps/details?id=com.alertzapp.prod&pcampaignid=web_share">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
+    </a>
+  </p>
+  <p align="center">
+    <a href="https://apps.apple.com/us/app/alertz-app/id6751737156">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
+    </a>
+  </p>
+</div>
+
+### NovaVault
+
+**Description:** A tenant-locked customer data plane architecture featuring asymmetric Ed25519 offline license validation. This project includes cryptographic license verification logic and seamlessly integrates backend routers with Next.js frontend viewers. 
+
+**Architecture:** Client-Server Architecture, Cryptographic Validation
+
+**Stack:** Python, FastAPI, Pydantic, SQLAlchemy, Uvicorn, Poetry, Next.js
+
+**Security:** Ed25519 Asymmetric Cryptography, Offline License Validation, Tenant Locking
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://github.com/AJA237/nova-vault-backend">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" width="150" alt="GitHub Repo">
+    </a>
+  </p>
+</div>
+
+### Africa Re Portal 
+
+**Description:** Backend infrastructure and AI readiness frameworks engineered for Africa Re. The architecture implements Azure services, document upload endpoints, and interactive HTML displays tailored for architectural assessment gates.
+
+**Architecture:** API-Driven Architecture, Cloud-Native Architecture
+
+**Cloud:** Microsoft Azure
+
+**Stack:** Python, FastAPI, Poetry
+
+**Key Capabilities:** Document Upload APIs, Interactive HTML Interfaces, Architectural Assessment Workflows, AI-Readiness Infrastructure
+
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://github.com/AJA237/africa-re-portal-backend">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" width="150" alt="GitHub Repo">
+    </a>
+  </p>
+</div>
+
+
+### TechStart by Caasitech (Web)
+
+**Description:** TechStart is a comprehensive career discovery platform designed to guide individuals, ranging from students to professionals, toward sustainable tech careers aligned with their strengths and goals. The platform offers:​
+- A proprietary assessment tool analyzing personality, learning styles, and career aspirations.
+- Two tailored tracks: TechStart Youth for middle and high school students, and TechStart Pro for adults and career changers.
+- Structured coaching, personalized career roadmaps, and access to a Career Success Hub.​
+
+This initiative has empowered over 500 individuals across the U.S., Nigeria, and Cameroon to make informed decisions about their tech career paths.
+
+**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Google Maps
+
+**State Management:** Redox
+
+**Key Capabilities:** Career Assessment, Personalized Recommendations, Career Roadmaps, Coaching Workflows, Career Resources
+
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://github.com/AJA237/nova-vault-backend">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" width="150" alt="GitHub Repo">
+    </a>
+  </p>
+</div>
+
+### CamVoyage by Caasitech (Web)
 
 **Description:** CamVoyage is an innovative platform aimed at promoting tourism and cultural heritage in Cameroon. It provides users with:​
+
 - Curated travel experiences highlighting Cameroon's diverse landscapes and cultures.
 - Interactive guides and resources for both local and international tourists.
 - Integration with local businesses to boost community engagement and economic growth.​
@@ -114,45 +234,53 @@ This project reflects a commitment to leveraging technology for cultural preserv
 
 **State Management:** Redox
 
+**Integrations:** Google Maps, Firebase
+
+**Key Capabilities:** Travel Discovery, Interactive Guides, Location-Based Experiences, Cultural Information, Local Business Integration
 
 <div style="display: flex; justify-content: center;">
   <p align="center">
-    <a href="https://play.google.com/store/apps/details?id=com.sosbycaasitech.cameroon">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
+    <a href="https://github.com/AJA237/nova-vault-backend">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" width="150" alt="GitHub Repo">
     </a>
   </p>
-<!--   <p align="center">
-    <a href="https://apps.apple.com/us/app/tripplnr-com/id6470180069">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
-    </a>
-  </p> -->
 </div>
 
-### TechStart by Caasitech (Web)
 
-**Description:** TechStart is a comprehensive career discovery platform designed to guide individuals—ranging from students to professionals—toward sustainable tech careers aligned with their strengths and goals. The platform offers:​
-- A proprietary assessment tool analyzing personality, learning styles, and career aspirations.
-- Two tailored tracks: TechStart Youth for middle and high school students, and TechStart Pro for adults and career changers.
-- Structured coaching, personalized career roadmaps, and access to a Career Success Hub.​
+### KmerLink (Web)
 
-This initiative has empowered over 500 individuals across the U.S., Nigeria, and Cameroon to make informed decisions about their tech career paths.
+**Description:** KmerLink is a digital platform focused on connecting users with relevant services, information, and opportunities within the Cameroonian ecosystem. The project explores how technology can improve access to locally relevant digital services and connections.
 
-**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Google Maps
+**Architecture:** Clean Code Architecture, Layered Approach used (data, domain, presentation layers), Client-Server Architecture
 
-**State Management:** BLoC (cubit)
+**State Management:** Redox
+
+**Integrations:** Google Maps, Firebase
 
 
 <div style="display: flex; justify-content: center;">
   <p align="center">
-    <a href="https://play.google.com/store/apps/details?id=com.sosbycaasitech.cameroon">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
+    <a href="https://github.com/AJA237/nova-vault-backend">
+      <img src="https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white" width="150" alt="GitHub Repo">
     </a>
   </p>
-<!--   <p align="center">
-    <a href="https://apps.apple.com/us/app/tripplnr-com/id6470180069">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
+</div>
+
+### News Title Generation Model
+
+**Description:** A custom fine-tuned language model based on the Ateeqq/news-title-generator architecture designed to generate alert titles. The model was trained on aggregated datasets using PyTorch and TRL SFTTrainer on Google Colab hardware, and deployed via local backend endpoints.
+
+**Architecture:** Transformer-based LLM Fine-Tuning
+
+**Stack:** PyTorch, Hugging Face Transformers, TRL, Google Colab
+
+
+<div style="display: flex; justify-content: center;">
+  <p align="center">
+    <a href="https://huggingface.co/">
+      <img src="https://img.shields.io/badge/Hugging%20Face-Model-FFD21E?logo=huggingface&logoColor=black" width="150" alt="Hugging Face">
     </a>
-  </p> -->
+  </p>
 </div>
 
 <br> <be>
