@@ -93,7 +93,7 @@ Here are some ideas to get you started:
 **Key Features:** Panic Button, Voice Alerts, Gesture Activation, Real-Time Location Sharing, Emergency Contact Notifications
 
 
-<div style="display: flex; justify-content: center;">
+<div style="display: flex; justify-content: center; align-items: center; gap: 16px;">
   <p align="center">
     <a href="https://play.google.com/store/apps/details?id=com.sosbycaasitech.cameroon">
       <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
@@ -120,15 +120,15 @@ Here are some ideas to get you started:
 **Key Features:** Emergency Alerts, Location Sharing, Emergency Contacts, Rapid SOS Activation
 
 
-<div style="display: flex; justify-content: center;">
+<div style="display: flex; justify-content: center; align-items: center; gap: 16px;">
   <p align="center">
     <a href="https://play.google.com/store/apps/details?id=com.sosbycaasitech.nigeria&pcampaignid=web_share">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
+      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="Google Play Store">
     </a>
   </p>
   <p align="center">
     <a href="https://apps.apple.com/se/app/sos-nigeria/id6746138237?l=en-GB&platform=ipad">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="180" alt="AppStore">
     </a>
   </p>
 </div>
@@ -144,17 +144,13 @@ Here are some ideas to get you started:
 **Integrations:** Location Services, Firebase, Google Maps
 
 
-<div style="display: flex; justify-content: center;">
-  <p align="center">
-    <a href="https://play.google.com/store/apps/details?id=com.alertzapp.prod&pcampaignid=web_share">
-      <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="AppStore">
-    </a>
-  </p>
-  <p align="center">
-    <a href="https://apps.apple.com/us/app/alertz-app/id6751737156">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Download_on_the_App_Store_Badge_IT_RGB_blk.svg/800px-Download_on_the_App_Store_Badge_IT_RGB_blk.svg.png" width="180" alt="Google Play Store">
-    </a>
-  </p>
+<div style="display: flex; justify-content: center; align-items: center; gap: 16px;">
+  <a href="https://play.google.com/store/apps/details?id=com.alertzapp.prod&pcampaignid=web_share">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="Google Play Store">
+  </a>
+  <a href="https://apps.apple.com/us/app/alertz-app/id6751737156">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="180" alt="App Store">
+  </a>
 </div>
 
 ### NovaVault
