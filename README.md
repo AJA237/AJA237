@@ -145,12 +145,13 @@ Here are some ideas to get you started:
 
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 16px;">
+<p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.alertzapp.prod&pcampaignid=web_share">
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200" alt="Google Play Store">
-  </a>
+  </a></p><p align="center">
   <a href="https://apps.apple.com/us/app/alertz-app/id6751737156">
     <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" width="180" alt="App Store">
-  </a>
+  </a></p>
 </div>
 
 ### NovaVault
